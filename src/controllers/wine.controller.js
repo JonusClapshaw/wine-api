@@ -93,4 +93,6 @@ export const deleteWine = (req, res) => {
         message: "Wine deleted successfully.",
         data: null
     });
+
+    return deleted;
 };
